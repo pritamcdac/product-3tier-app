@@ -1,4 +1,4 @@
-# Product 3-Tier Management Application
+# Product 3-Tier Management Applications.
 
 ## Project Structure
 
